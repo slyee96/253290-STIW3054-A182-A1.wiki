@@ -22,7 +22,7 @@ https://github.com/slyee96/253290-STIW3054-A182-A1/blob/master/Ass1%20new.PNG
 Youtube Presentation:
 
 Reference:
-1. https://en.wikipedia.org/wiki/Software_development_effort_estimation
+1. Reference about Software development effort estimation: https://en.wikipedia.org/wiki/Software_development_effort_estimation
 2. The main reference:Estimating Software Based on Use Case Points: (https://github.com/STIW3054-A182/Assignments/blob/master/carroll2005.pdf)
 3. The ObjectAid UML Explorer is an agile and lightweight code visualization tool for the Eclipse IDE. (https://www.objectaid.com/home)
-4. The metrics plugin is CPL1.0, the same license as Eclipse itself. It uses the following open source code by others, without these packages, this tool would not have been possible. Thanks for all the good work! The source to any modifications is available in the metricssrc.zip. (http://metrics2.sourceforge.net/)
+4. The metrics plugin is CPL1.0, the same license as Eclipse itself. (http://metrics2.sourceforge.net/)
